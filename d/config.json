@@ -1,18 +1,12 @@
 {
-  "version": 12,
-  "updatedAt": "2026-07-28T15:14:41Z",
+  "version": 13,
+  "updatedAt": "2026-12-03T07:40:56Z",
   "servers": [
     {
-      "name": "主节点",
-      "apiBase": "https://voicezone.vip",
-      "region": "hk",
+      "name": "CloudFront 主节点",
+      "apiBase": "https://d13p5ifv0ftkff.cloudfront.net",
+      "region": "global",
       "priority": 1
-    },
-    {
-      "name": "主节点",
-      "apiBase": "https://nightroom.live",
-      "region": "hk",
-      "priority": 2
     }
   ]
 }
