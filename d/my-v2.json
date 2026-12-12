@@ -1,24 +1,24 @@
 {
-  "version": 7,
-  "updatedAt": "2026-11-03T23:16:07Z",
+  "version": 8,
+  "updatedAt": "2026-12-12T10:17:17Z",
   "servers": [
     {
       "name": "主节点",
-      "registrationEndpoint": "https://api.mirelix.live/api/nplink/v1/device/registrations",
-      "ticketEndpoint": "https://api.mirelix.live/api/nplink/v1/device/session-tickets",
-      "configEndpoint": "https://api.mirelix.live/api/nplink/v1/device/config",
-      "wsUrl": "wss://ws.mirelix.live/api/nplink/v1/device/ws",
-      "healthUrl": "https://api.mirelix.live/healthz",
+      "registrationEndpoint": "https://test.mirelix.live/api/nplink/v1/device/registrations",
+      "ticketEndpoint": "https://test.mirelix.live/api/nplink/v1/device/session-tickets",
+      "configEndpoint": "https://test.mirelix.live/api/nplink/v1/device/config",
+      "wsUrl": "wss://test.mirelix.live/api/nplink/v1/device/ws",
+      "healthUrl": "https://test.mirelix.live/healthz",
       "region": "in",
       "priority": 1
     },
     {
       "name": "AWS GA 受控备用节点",
-      "registrationEndpoint": "https://api.mirelix.live/api/nplink/v1/device/registrations",
-      "ticketEndpoint": "https://api-ga.mirelix.live/api/nplink/v1/device/session-tickets",
-      "configEndpoint": "https://api.mirelix.live/api/nplink/v1/device/config",
-      "wsUrl": "wss://ws-ga.mirelix.live/api/nplink/v1/device/ws",
-      "healthUrl": "https://api.mirelix.live/healthz",
+      "registrationEndpoint": "https://test.mirelix.live/api/nplink/v1/device/registrations",
+      "ticketEndpoint": "https://test.mirelix.live/api/nplink/v1/device/session-tickets",
+      "configEndpoint": "https://test.mirelix.live/api/nplink/v1/device/config",
+      "wsUrl": "wss://test.mirelix.live/api/nplink/v1/device/ws",
+      "healthUrl": "https://test.mirelix.live/healthz",
       "region": "in-ga",
       "priority": 100
     }
