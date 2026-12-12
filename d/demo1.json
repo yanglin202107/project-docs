@@ -1,11 +1,11 @@
 {
-  "version": 2,
-  "updatedAt": "2026-09-15T15:15:07Z",
+  "version": 3,
+  "updatedAt": "2026-12-12T08:51:59Z",
   "servers": [
     {
       "name": "局域网 Nginx",
-      "apiBase": "http://192.168.1.3:41008",
-      "wsUrl": "ws://192.168.1.3:41008/api/nplink/v1/device/ws",
+      "apiBase": "https://test.mirelix.live",
+      "wsUrl": "wss://test.mirelix.live/api/nplink/v1/device/ws",
       "region": "lan",
       "priority": 1
     }
