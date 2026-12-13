@@ -1,12 +1,18 @@
 {
-  "version": 13,
-  "updatedAt": "2026-12-03T07:40:56Z",
+  "version": 14,
+  "updatedAt": "2026-12-13T15:11:13Z",
   "servers": [
     {
-      "name": "CloudFront 主节点",
-      "apiBase": "https://d13p5ifv0ftkff.cloudfront.net",
-      "region": "global",
+      "name": "印度旧版主节点",
+      "apiBase": "https://voicezone.vip",
+      "region": "ap-south-1",
       "priority": 1
+    },
+    {
+      "name": "印度旧版备用节点",
+      "apiBase": "https://nightroom.live",
+      "region": "ap-south-1",
+      "priority": 2
     }
   ]
 }
