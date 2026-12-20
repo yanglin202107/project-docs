@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-20T07:55:31Z",
+  "servers": [
+    {
+      "name": "主节点",
+      "apiBase": "https://api.glbyplaytv.live",
+      "wsUrl": "wss://ws.glbyplaytv.live",
+      "region": "hk",
+      "priority": 1
+    }
+  ]
+}
