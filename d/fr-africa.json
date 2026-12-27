@@ -1,10 +1,10 @@
 {
-  "version": 1,
-  "updatedAt": "2026-11-06T22:58:29Z",
+  "version": 2,
+  "updatedAt": "2026-12-27T23:31:22Z",
   "servers": [
     {
       "name": "巴黎主节点",
-      "apiBase": "https://clipwavetv.top",
+      "apiBase": "https://api.clipwavetv.top",
       "wsUrl": "wss://clipwavetv.top/api/nplink/v1/device/ws",
       "region": "fr-africa",
       "priority": 1
